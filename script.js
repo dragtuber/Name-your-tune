@@ -39,9 +39,8 @@ try {
         <img src="${highQualityArt}">
         <h2>${song.trackName}</h2>
         <p>${song.artistName}</p>
-       <audio controls>
-            <source src="${song.previewUrl}" type="audio/mpeg">
-        </audio>
+       <audio controls preload="none" src="${song.previewUrl}">
+</audio>
         </div>`
     })}
 catch (error) {
