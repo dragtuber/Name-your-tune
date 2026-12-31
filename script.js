@@ -41,7 +41,7 @@ try {
         <p>${song.artistName}</p>
        <audio controls preload="none" src="${song.previewUrl}">
 </audio>
-        </div>
+        </div> `;
     });
 }catch (error) {
     results.innerHTML="<p> Something went wrong. Please try again. </p>"
