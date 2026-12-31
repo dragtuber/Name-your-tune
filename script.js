@@ -1,3 +1,4 @@
+alert("JavaScript is running!");
 let searchBTN=document.getElementById("searchBtn")
 searchBTN.addEventListener("click", getMusic)
 let searchInput=document.getElementById("searchInput")
