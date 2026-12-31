@@ -1,6 +1,7 @@
 let searchBTN=document.getElementById("searchBtn")
 searchBTN.addEventListener("click", getMusic)
 let searchInput=document.getElementById("searchInput")
+let results=document.getElementById("results")
 searchInput.addEventListener("keydown", function(event){
     if (event.key == "Enter") {
         getMusic()
@@ -22,7 +23,6 @@ document.getElementById("rightBtn").addEventListener("click", function() {
 async function getMusic(){
     let input=document.getElementById("searchInput")
     let inputValue=input.value 
-    let results=document.getElementById("results")
     results.innerHTML="<p> Searching for them! </p>"
 try {
     let response=await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(inputValue)}&entity=song`)
