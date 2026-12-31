@@ -1,12 +1,6 @@
 p, h1{
     font-family: "Montserrat", sans-serif;
 }
-.search button {
-    position: relative;
-    z-index: 10;
-    cursor: pointer;
-    pointer-events: auto;
-}
 body {
     background: linear-gradient(
         135deg,
