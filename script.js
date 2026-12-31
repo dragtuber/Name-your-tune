@@ -42,8 +42,8 @@ try {
        <audio controls preload="none" src="${song.previewUrl}">
 </audio>
         </div>
-    })}
-catch (error) {
+    });
+}catch (error) {
     results.innerHTML="<p> Something went wrong. Please try again. </p>"
 }}
     
