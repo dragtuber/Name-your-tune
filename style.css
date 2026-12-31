@@ -1,0 +1,91 @@
+p, h1{
+    font-family: "Montserrat", sans-serif;
+}
+body {
+    background: linear-gradient(
+        135deg,
+        #85BDBF,
+        #C2FCF7,
+        #C9FBFF
+    );
+     min-height: 100vh;
+    margin: 0;
+}
+.gallery {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+    margin: 30px auto;
+}
+
+#results {
+    display: flex;
+    width: 320px;
+    flex: 0 0 320px;
+    box-sizing: border-box;
+    overflow-x: auto;
+    padding: 0;
+    gap: 0;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+#results::-webkit-scrollbar {
+    display: none;
+}
+
+.musiccard {
+    background: #88A0A8;
+    padding: 15px;
+    border-radius: 15px;
+    flex: 0 0 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    margin: 0;
+    font-family: "Montserrat", sans-serif;
+}
+
+.musiccard img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery button {
+    padding: 12px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 30px auto;
+}
+
+.search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search input {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #888;
+}
+
+.search button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
